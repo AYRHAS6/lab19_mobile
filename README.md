@@ -1,0 +1,5 @@
+### Room, MVVM, Repository, ViewModel, LiveData et RecyclerView
+LAB 19 introduit l'architecture MVVM appliquée à Android avec Java, en construisant une application de notes persistantes. Le projet est découpé en couches distinctes : une Entity qui définit la structure de la table SQLite, un DAO qui expose les requêtes, une RoomDatabase comme point d'accès unique à la base, un Repository qui exécute les opérations sur un thread secondaire (Room interdit le thread principal), un ViewModel qui expose les données à l'UI et survit aux rotations d'écran, et un RecyclerView avec son Adapter pour afficher la liste. Le tout est relié par LiveData, qui notifie automatiquement la MainActivity à chaque changement de données. L'application finale permet d'ajouter une note (titre + description), de la supprimer par clic long, et de persister les données localement — le tout sans jamais écrire de logique métier directement dans l'Activity
+
+https://github.com/user-attachments/assets/23c56f38-e29a-4368-9361-5725385b024e
+
